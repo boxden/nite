@@ -12,7 +12,6 @@
     <Project Path="C:/Program Files (x86)/Steam/steamapps/common/sbox/editor/ActionGraph/Code/actiongraph.csproj" />
     <Project Path="C:/Program Files (x86)/Steam/steamapps/common/sbox/editor/AnimGraph/Code/animgraph.csproj" />
     <Project Path="C:/Program Files (x86)/Steam/steamapps/common/sbox/editor/AnimGraph/UnitTests/animgraph.unittest.csproj" />
-    <Project Path="C:/Program Files (x86)/Steam/steamapps/common/sbox/editor/DooEditor/Code/dooeditor.csproj" />
     <Project Path="C:/Program Files (x86)/Steam/steamapps/common/sbox/editor/Hammer/Code/hammer.csproj" />
     <Project Path="C:/Program Files (x86)/Steam/steamapps/common/sbox/editor/MovieMaker/Code/moviemaker.csproj" />
     <Project Path="C:/Program Files (x86)/Steam/steamapps/common/sbox/editor/MovieMaker/UnitTests/moviemaker.unittest.csproj" />

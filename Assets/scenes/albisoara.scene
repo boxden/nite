@@ -30,6 +30,7 @@
           "Friction": null,
           "HideInGame": false,
           "IsTrigger": false,
+          "LightmapOffset": null,
           "Mesh": {
             "Data": {
               "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
@@ -438,6 +439,7 @@
           "Flags": 0,
           "BodyGroups": 18446744073709551615,
           "CreateAttachments": false,
+          "LightmapOffset": null,
           "LodOverride": null,
           "MaterialGroup": null,
           "MaterialOverride": null,
@@ -1447,7 +1449,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1469,12 +1471,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1502,7 +1505,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1549,7 +1552,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1571,12 +1574,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1604,7 +1608,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1651,7 +1655,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1673,12 +1677,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1706,7 +1711,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1753,7 +1758,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1775,12 +1780,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1808,7 +1814,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1855,7 +1861,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1877,12 +1883,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1910,7 +1917,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1957,7 +1964,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -1979,12 +1986,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2012,7 +2020,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2059,7 +2067,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2081,12 +2089,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2114,7 +2123,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2161,7 +2170,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2183,12 +2192,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2216,7 +2226,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2263,7 +2273,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2285,12 +2295,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2318,7 +2329,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2365,7 +2376,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2387,12 +2398,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2420,7 +2432,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2467,7 +2479,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2489,12 +2501,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2522,7 +2535,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2569,7 +2582,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2591,12 +2604,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2624,7 +2638,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2671,7 +2685,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2693,12 +2707,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2726,7 +2741,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2792,7 +2807,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2814,12 +2829,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2847,7 +2863,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2894,7 +2910,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2916,12 +2932,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2949,7 +2966,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -2996,7 +3013,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3018,12 +3035,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3051,7 +3069,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3098,7 +3116,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3120,12 +3138,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3153,7 +3172,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3200,7 +3219,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3222,12 +3241,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3255,7 +3275,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3302,7 +3322,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3324,12 +3344,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3357,7 +3378,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3404,7 +3425,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3426,12 +3447,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3459,7 +3481,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3506,7 +3528,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3528,12 +3550,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3561,7 +3584,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3608,7 +3631,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3630,12 +3653,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3663,7 +3687,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3710,7 +3734,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3732,12 +3756,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3765,7 +3790,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3812,7 +3837,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3834,12 +3859,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3867,7 +3893,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3914,7 +3940,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3936,12 +3962,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -3969,7 +3996,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4016,7 +4043,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4038,12 +4065,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4071,7 +4099,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4118,7 +4146,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4140,12 +4168,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4173,7 +4202,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4239,7 +4268,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4261,12 +4290,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4294,7 +4324,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4341,7 +4371,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4363,12 +4393,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4396,7 +4427,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4443,7 +4474,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4465,12 +4496,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4498,7 +4530,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4545,7 +4577,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4567,12 +4599,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4600,7 +4633,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4647,7 +4680,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4669,12 +4702,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4702,7 +4736,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4749,7 +4783,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4771,12 +4805,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4804,7 +4839,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4851,7 +4886,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4873,12 +4908,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4906,7 +4942,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4953,7 +4989,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -4975,12 +5011,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5008,7 +5045,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5055,7 +5092,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5077,12 +5114,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5110,7 +5148,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5157,7 +5195,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5179,12 +5217,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5212,7 +5251,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5259,7 +5298,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5281,12 +5320,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5314,7 +5354,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5361,7 +5401,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5383,12 +5423,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5416,7 +5457,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5463,7 +5504,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5485,12 +5526,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5518,7 +5560,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5565,7 +5607,7 @@
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5587,12 +5629,13 @@
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
                       "CreateAttachments": false,
+                      "LightmapOffset": null,
                       "LodOverride": null,
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5620,7 +5663,7 @@
                       "Friction": null,
                       "IsTrigger": false,
                       "Model": {
-                        "Id": "cec4e6c2-9db1-4831-a305-7069d8226d5c",
+                        "Id": "739243bc-b041-4b4e-a197-a840e151bd8d",
                         "Path": "models/sbox_props/metal_fences/metal_fence_panel/metal_fence_panel.vmdl"
                       },
                       "OnComponentDestroy": null,
@@ -5745,6 +5788,7 @@
               "Friction": null,
               "HideInGame": false,
               "IsTrigger": false,
+              "LightmapOffset": null,
               "Mesh": {
                 "Data": {
                   "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
@@ -5800,6 +5844,7 @@
               "Friction": null,
               "HideInGame": false,
               "IsTrigger": false,
+              "LightmapOffset": null,
               "Mesh": {
                 "Data": {
                   "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
@@ -5927,6 +5972,7 @@
               "Friction": null,
               "HideInGame": false,
               "IsTrigger": false,
+              "LightmapOffset": null,
               "Mesh": {
                 "Data": {
                   "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
@@ -6225,6 +6271,7 @@
               "Friction": null,
               "HideInGame": false,
               "IsTrigger": false,
+              "LightmapOffset": null,
               "Mesh": {
                 "Data": {
                   "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
@@ -6306,6 +6353,7 @@
               "Friction": null,
               "HideInGame": false,
               "IsTrigger": false,
+              "LightmapOffset": null,
               "Mesh": {
                 "Data": {
                   "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
@@ -6360,7 +6408,7 @@
           "IsStatic": true,
           "MaterialGroup": "default",
           "Model": {
-            "Id": "238b7b60-5488-4e71-9853-52ad8e33d0aa",
+            "Id": "0d5b5109-de21-4734-b3da-f62ad5df1055",
             "Path": "models/industrial_lights01/industrial_light01.vmdl"
           },
           "OnComponentDestroy": null,
@@ -6382,12 +6430,13 @@
           "Flags": 0,
           "BodyGroups": 18446744073709551615,
           "CreateAttachments": false,
+          "LightmapOffset": null,
           "LodOverride": null,
           "MaterialGroup": "default",
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "238b7b60-5488-4e71-9853-52ad8e33d0aa",
+            "Id": "0d5b5109-de21-4734-b3da-f62ad5df1055",
             "Path": "models/industrial_lights01/industrial_light01.vmdl"
           },
           "OnComponentDestroy": null,
@@ -6415,7 +6464,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "238b7b60-5488-4e71-9853-52ad8e33d0aa",
+            "Id": "0d5b5109-de21-4734-b3da-f62ad5df1055",
             "Path": "models/industrial_lights01/industrial_light01.vmdl"
           },
           "OnComponentDestroy": null,
@@ -6550,6 +6599,7 @@
           "Friction": null,
           "HideInGame": false,
           "IsTrigger": false,
+          "LightmapOffset": null,
           "Mesh": {
             "Data": {
               "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
@@ -6681,6 +6731,7 @@
           "Friction": null,
           "HideInGame": false,
           "IsTrigger": false,
+          "LightmapOffset": null,
           "Mesh": {
             "Data": {
               "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
@@ -6736,6 +6787,7 @@
           "Friction": null,
           "HideInGame": false,
           "IsTrigger": false,
+          "LightmapOffset": null,
           "Mesh": {
             "Data": {
               "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
@@ -6805,7 +6857,7 @@
               "IsStatic": true,
               "MaterialGroup": "default",
               "Model": {
-                "Id": "238b7b60-5488-4e71-9853-52ad8e33d0aa",
+                "Id": "0d5b5109-de21-4734-b3da-f62ad5df1055",
                 "Path": "models/industrial_lights01/industrial_light01.vmdl"
               },
               "OnComponentDestroy": null,
@@ -6827,12 +6879,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": "default",
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "238b7b60-5488-4e71-9853-52ad8e33d0aa",
+                "Id": "0d5b5109-de21-4734-b3da-f62ad5df1055",
                 "Path": "models/industrial_lights01/industrial_light01.vmdl"
               },
               "OnComponentDestroy": null,
@@ -6860,7 +6913,7 @@
               "Friction": null,
               "IsTrigger": false,
               "Model": {
-                "Id": "238b7b60-5488-4e71-9853-52ad8e33d0aa",
+                "Id": "0d5b5109-de21-4734-b3da-f62ad5df1055",
                 "Path": "models/industrial_lights01/industrial_light01.vmdl"
               },
               "OnComponentDestroy": null,
@@ -7066,6 +7119,7 @@
               "Friction": null,
               "HideInGame": true,
               "IsTrigger": true,
+              "LightmapOffset": null,
               "Mesh": {
                 "Data": {
                   "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
@@ -7488,6 +7542,7 @@
           "Friction": null,
           "HideInGame": false,
           "IsTrigger": false,
+          "LightmapOffset": null,
           "Mesh": {
             "Data": {
               "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
@@ -7742,7 +7797,7 @@
     "GameObjectSystems": {
       "Sandbox.Clutter.ClutterGridSystem": {
         "Storage": {
-          "$blob": "64db792e-5935-8fbc-8cfa-050cd49fa7fd",
+          "$blob": "91eee243-c65c-8086-a4bb-6778a76b101e",
           "$refs": []
         }
       },

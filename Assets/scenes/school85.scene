@@ -44,7 +44,7 @@
               "IsStatic": true,
               "MaterialGroup": null,
               "Model": {
-                "Id": "38689e29-a40d-4c5b-9950-e50d3d31490e",
+                "Id": "5b8c03e1-c442-423c-a3a8-f94836f98c0a",
                 "Path": "models/rust_props/ladder_set/ladder_300_top.vmdl"
               },
               "OnComponentDestroy": null,
@@ -66,12 +66,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "38689e29-a40d-4c5b-9950-e50d3d31490e",
+                "Id": "5b8c03e1-c442-423c-a3a8-f94836f98c0a",
                 "Path": "models/rust_props/ladder_set/ladder_300_top.vmdl"
               },
               "OnComponentDestroy": null,
@@ -99,7 +100,7 @@
               "Friction": null,
               "IsTrigger": false,
               "Model": {
-                "Id": "38689e29-a40d-4c5b-9950-e50d3d31490e",
+                "Id": "5b8c03e1-c442-423c-a3a8-f94836f98c0a",
                 "Path": "models/rust_props/ladder_set/ladder_300_top.vmdl"
               },
               "OnComponentDestroy": null,
@@ -146,7 +147,7 @@
               "IsStatic": true,
               "MaterialGroup": null,
               "Model": {
-                "Id": "d8f21787-729e-436f-a011-1d26aac1c96a",
+                "Id": "a3a0cba6-dc62-4f7f-9885-d98ebc46de54",
                 "Path": "models/rust_props/ladder_set/ladder_600.vmdl"
               },
               "OnComponentDestroy": null,
@@ -168,12 +169,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "d8f21787-729e-436f-a011-1d26aac1c96a",
+                "Id": "a3a0cba6-dc62-4f7f-9885-d98ebc46de54",
                 "Path": "models/rust_props/ladder_set/ladder_600.vmdl"
               },
               "OnComponentDestroy": null,
@@ -201,7 +203,7 @@
               "Friction": null,
               "IsTrigger": false,
               "Model": {
-                "Id": "d8f21787-729e-436f-a011-1d26aac1c96a",
+                "Id": "a3a0cba6-dc62-4f7f-9885-d98ebc46de54",
                 "Path": "models/rust_props/ladder_set/ladder_600.vmdl"
               },
               "OnComponentDestroy": null,
@@ -248,7 +250,7 @@
               "IsStatic": true,
               "MaterialGroup": null,
               "Model": {
-                "Id": "d8f21787-729e-436f-a011-1d26aac1c96a",
+                "Id": "a3a0cba6-dc62-4f7f-9885-d98ebc46de54",
                 "Path": "models/rust_props/ladder_set/ladder_600.vmdl"
               },
               "OnComponentDestroy": null,
@@ -270,12 +272,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "d8f21787-729e-436f-a011-1d26aac1c96a",
+                "Id": "a3a0cba6-dc62-4f7f-9885-d98ebc46de54",
                 "Path": "models/rust_props/ladder_set/ladder_600.vmdl"
               },
               "OnComponentDestroy": null,
@@ -303,7 +306,7 @@
               "Friction": null,
               "IsTrigger": false,
               "Model": {
-                "Id": "d8f21787-729e-436f-a011-1d26aac1c96a",
+                "Id": "a3a0cba6-dc62-4f7f-9885-d98ebc46de54",
                 "Path": "models/rust_props/ladder_set/ladder_600.vmdl"
               },
               "OnComponentDestroy": null,
@@ -449,12 +452,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "d240e373-8607-408d-bd8b-d4efe2713a8e",
+                "Id": "237e81cc-99e4-44f9-9e7d-1097a77bebcf",
                 "Path": "models/trees/shitty_pine_tree2.vmdl"
               },
               "OnComponentDestroy": null,
@@ -498,12 +502,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "d240e373-8607-408d-bd8b-d4efe2713a8e",
+                "Id": "237e81cc-99e4-44f9-9e7d-1097a77bebcf",
                 "Path": "models/trees/shitty_pine_tree2.vmdl"
               },
               "OnComponentDestroy": null,
@@ -547,12 +552,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "d240e373-8607-408d-bd8b-d4efe2713a8e",
+                "Id": "237e81cc-99e4-44f9-9e7d-1097a77bebcf",
                 "Path": "models/trees/shitty_pine_tree2.vmdl"
               },
               "OnComponentDestroy": null,
@@ -596,12 +602,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "d240e373-8607-408d-bd8b-d4efe2713a8e",
+                "Id": "237e81cc-99e4-44f9-9e7d-1097a77bebcf",
                 "Path": "models/trees/shitty_pine_tree2.vmdl"
               },
               "OnComponentDestroy": null,
@@ -645,12 +652,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "d240e373-8607-408d-bd8b-d4efe2713a8e",
+                "Id": "237e81cc-99e4-44f9-9e7d-1097a77bebcf",
                 "Path": "models/trees/shitty_pine_tree2.vmdl"
               },
               "OnComponentDestroy": null,
@@ -694,12 +702,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "d240e373-8607-408d-bd8b-d4efe2713a8e",
+                "Id": "237e81cc-99e4-44f9-9e7d-1097a77bebcf",
                 "Path": "models/trees/shitty_pine_tree2.vmdl"
               },
               "OnComponentDestroy": null,
@@ -743,12 +752,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "d240e373-8607-408d-bd8b-d4efe2713a8e",
+                "Id": "237e81cc-99e4-44f9-9e7d-1097a77bebcf",
                 "Path": "models/trees/shitty_pine_tree2.vmdl"
               },
               "OnComponentDestroy": null,
@@ -792,12 +802,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "d240e373-8607-408d-bd8b-d4efe2713a8e",
+                "Id": "237e81cc-99e4-44f9-9e7d-1097a77bebcf",
                 "Path": "models/trees/shitty_pine_tree2.vmdl"
               },
               "OnComponentDestroy": null,
@@ -841,12 +852,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": "default",
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "660e99fc-70b9-40a5-8a54-fa522bc3c97f",
+                "Id": "873258f1-b8b5-46ad-a92c-e1e50235353e",
                 "Path": "models/sbox_props/shrubs/beech/beech_bush_medium.vmdl"
               },
               "OnComponentDestroy": null,
@@ -890,12 +902,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "660e99fc-70b9-40a5-8a54-fa522bc3c97f",
+                "Id": "873258f1-b8b5-46ad-a92c-e1e50235353e",
                 "Path": "models/sbox_props/shrubs/beech/beech_bush_medium.vmdl"
               },
               "OnComponentDestroy": null,
@@ -939,12 +952,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "660e99fc-70b9-40a5-8a54-fa522bc3c97f",
+                "Id": "873258f1-b8b5-46ad-a92c-e1e50235353e",
                 "Path": "models/sbox_props/shrubs/beech/beech_bush_medium.vmdl"
               },
               "OnComponentDestroy": null,
@@ -988,12 +1002,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "d6e7cb9d-e6fa-4ce6-9e90-6acad3a44141",
+                "Id": "8620e635-688d-4fd4-be21-a5ea9d678c5d",
                 "Path": "models/nature/ivy_fresh/ivy_fresh_02/ivy_fresh_02a.vmdl"
               },
               "OnComponentDestroy": null,
@@ -1037,12 +1052,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "dadd6b08-dc28-4b28-9104-3726d208441d",
+                "Id": "c206ec16-42c7-430e-b0bf-802816eba84e",
                 "Path": "models/sbox_props/shrubs/beech/beech_bush_medium_wall_corner.vmdl"
               },
               "OnComponentDestroy": null,
@@ -1086,12 +1102,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "dadd6b08-dc28-4b28-9104-3726d208441d",
+                "Id": "c206ec16-42c7-430e-b0bf-802816eba84e",
                 "Path": "models/sbox_props/shrubs/beech/beech_bush_medium_wall_corner.vmdl"
               },
               "OnComponentDestroy": null,
@@ -1135,12 +1152,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "ec3c273a-bcf2-4165-ab38-b7afb54d5297",
+                "Id": "191381ad-986a-4e7c-9ecf-966b5142293d",
                 "Path": "models/sbox_props/shrubs/beech/beech_bush_regular_medium_a.vmdl"
               },
               "OnComponentDestroy": null,
@@ -1184,12 +1202,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "c8090b9f-a7b4-4216-bcf2-f2b228848833",
+                "Id": "326fac5a-7f7d-4bd2-981a-04859db93eba",
                 "Path": "models/sbox_props/shrubs/beech/beech_shrub_wide_large.vmdl"
               },
               "OnComponentDestroy": null,
@@ -1233,12 +1252,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "c8090b9f-a7b4-4216-bcf2-f2b228848833",
+                "Id": "326fac5a-7f7d-4bd2-981a-04859db93eba",
                 "Path": "models/sbox_props/shrubs/beech/beech_shrub_wide_large.vmdl"
               },
               "OnComponentDestroy": null,
@@ -1282,12 +1302,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": null,
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "c8090b9f-a7b4-4216-bcf2-f2b228848833",
+                "Id": "326fac5a-7f7d-4bd2-981a-04859db93eba",
                 "Path": "models/sbox_props/shrubs/beech/beech_shrub_wide_large.vmdl"
               },
               "OnComponentDestroy": null,
@@ -1334,7 +1355,7 @@
               "IsStatic": true,
               "MaterialGroup": "default",
               "Model": {
-                "Id": "bda8d402-71f5-4a5d-a558-d0d8c52a9f07",
+                "Id": "929c46d9-5e0e-4c73-899f-556c6aadc496",
                 "Path": "models/sbox_props/trees/oak/tree_oak_big_b.vmdl"
               },
               "OnComponentDestroy": null,
@@ -1356,12 +1377,13 @@
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
               "CreateAttachments": false,
+              "LightmapOffset": null,
               "LodOverride": null,
               "MaterialGroup": "default",
               "MaterialOverride": null,
               "Materials": null,
               "Model": {
-                "Id": "bda8d402-71f5-4a5d-a558-d0d8c52a9f07",
+                "Id": "929c46d9-5e0e-4c73-899f-556c6aadc496",
                 "Path": "models/sbox_props/trees/oak/tree_oak_big_b.vmdl"
               },
               "OnComponentDestroy": null,
@@ -1389,7 +1411,7 @@
               "Friction": null,
               "IsTrigger": false,
               "Model": {
-                "Id": "bda8d402-71f5-4a5d-a558-d0d8c52a9f07",
+                "Id": "929c46d9-5e0e-4c73-899f-556c6aadc496",
                 "Path": "models/sbox_props/trees/oak/tree_oak_big_b.vmdl"
               },
               "OnComponentDestroy": null,
@@ -1433,7 +1455,7 @@
           "__guid": "2e08f7ae-4436-4014-a9d1-0ebf14533e41",
           "__enabled": true,
           "Flags": 0,
-          "__version": 1,
+          "__version": 2,
           "BakedTexture": null,
           "Bounds": {
             "Mins": "-1346.04504,-5530.66406,-106.053596",
@@ -2551,6 +2573,7 @@
           "Friction": null,
           "HideInGame": false,
           "IsTrigger": true,
+          "LightmapOffset": null,
           "Mesh": {
             "Data": {
               "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
@@ -2981,7 +3004,7 @@
           "__guid": "2f149a79-79f4-4daf-91ce-7feb0b9d4170",
           "__enabled": true,
           "Flags": 0,
-          "__version": 1,
+          "__version": 2,
           "BakedTexture": {
             "Id": "d1fb3892-3fee-476a-b637-ac36d919243f",
             "Path": "scenes/school85_scene_data/envmap/st4hxbul.vtex"
@@ -3003,7 +3026,7 @@
           "OnComponentStart": null,
           "OnComponentUpdate": null,
           "Priority": 0,
-          "Projection": "Sphere",
+          "Projection": "Box",
           "RenderExcludeTags": "",
           "Resolution": "Huge",
           "Texture": null,
@@ -3134,7 +3157,7 @@
     "GameObjectSystems": {
       "Sandbox.Clutter.ClutterGridSystem": {
         "Storage": {
-          "$blob": "64db792e-5935-8fbc-8cfa-050cd49fa7fd",
+          "$blob": "91eee243-c65c-8086-a4bb-6778a76b101e",
           "$refs": []
         }
       },
